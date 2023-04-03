@@ -1,12 +1,9 @@
-# NSB Programming Courses (in ALPHA)
-
-
-## Introduction to Programming
+# Introduction to Programming
 
 _Reproduced from [https://automatetheboringstuff.com/2e/chapter0/](https://automatetheboringstuff.com/2e/chapter0/)_
 
 
-### Why learn programming? 
+## Why learn programming? 
 
 “You’ve just done in two hours what it takes the three of us two days to do.” My college roommate was working at a retail electronics store in the early 2000s. Occasionally, the store would receive a spreadsheet of thousands of product prices from other stores. A team of three employees would print the spreadsheet onto a thick stack of paper and split it among themselves. For each product price, they would look up their store’s price and note all the products that their competitors sold for less. It usually took a couple of days.
 
@@ -17,7 +14,7 @@ After a couple of hours, he had a short program that read a competitor’s price
 **This is the power of computer programming. A computer is like a Swiss Army knife that you can configure for countless tasks. Many people spend hours clicking and typing to perform repetitive tasks, unaware that the machine they’re using could do their job in seconds if they gave it the right instructions.**
 
 
-### You get out what you put in
+## You get out what you put in
 
 _Programmers Don’t Need to Know Much Maths_
 
@@ -32,7 +29,7 @@ _Programming Is a Creative Activity_
 **Programming is a creative task, like painting, writing, knitting, or constructing LEGO castles.** Like painting a blank canvas, making software has many constraints but endless possibilities. The difference between programming and other creative activities is that when programming, you have all the raw materials you need in your computer… A decade-old computer is more than powerful enough to write programs. Once your program is written, it can be copied perfectly an infinite number of times. A knit sweater can only be worn by one person at a time, but a useful program can easily be shared online with the entire world.la
 
 
-### Using this document
+## Using this document
 
 1. This document is supposed to be beginner friendly, but also self contained. Please let us know if things are not being explained well enough in this document! Or if you have any questions, or there is content you would like to see added. 
 2. The document is in a few sections. 
@@ -47,7 +44,7 @@ _Programming Is a Creative Activity_
 We recommend starting with the excellent Computer Science course developed by folks over at [Crash Course](https://www.youtube.com/@crashcourse). [Episode #12](https://www.youtube.com/watch?v=l26oaHV7D40&list=PL8dPuuaLjXtNlUrzyH5r6jN9ulIgZBpdo&index=13) starts with a basic introduction to introductory programming ideas, including variables, statements, and loops. [We also recommend the rest of the course for learning the fundamentals of computer science more broadly].
 
 
-### Debugging code
+## Debugging code
 
 What happens when your code goes wrong? There are various ways to fix code. You could…
 
