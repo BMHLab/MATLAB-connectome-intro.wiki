@@ -23,7 +23,9 @@ Option 1: via GUI
 
         * Login to MASSIVE desktop
         * Go To Applications > General Scientific > MATLAB
-![example_sc](https://user-images.githubusercontent.com/98678665/229657492-b4962e79-6781-4fd5-a274-b942fbdcc647.png)
+![MATLAB MASSIVE GUI](https://user-images.githubusercontent.com/98678665/229658097-7435cc12-8ff0-4859-9b15-22c8a2bff998.png)
+
+
 
 
 
@@ -32,9 +34,11 @@ Option 2: via command line
 
 
         * Login to MASSIVE desktop
-        * Open terminal 
-        * Type module load matlab/r2022b
-        * Type matlab &
+        * Right click > Open in terminal
+        * Type `module load matlab/r2022b`
+        * Type `matlab &`
+
+![MATLAB MASSIVE terminal](https://user-images.githubusercontent.com/98678665/229658260-4ef151da-b0ed-4748-9d32-9f3bf07345ed.png)
 
 
 ## MATLAB on your own computer
