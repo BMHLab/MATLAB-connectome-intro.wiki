@@ -1,7 +1,4 @@
-- [[Intro]]
-
-
-
-
-
-[Intro]: [[00. NSB Programming Courses (in ALPHA)]]
+- [[00. NSB Programming Courses (in ALPHA)]]
+- Working on the Cluster
+  - [[MASSIVE HPC clusters]]
+  - [[Working on the Cluster]]
