@@ -1,1 +1,1 @@
-- [[00. NSB Programming Courses (in ALPHA)]](Introduction)
+- [[00. NSB Programming Courses (in ALPHA)|Intro]]
