@@ -1,5 +1,18 @@
-- [[00. NSB Programming Courses (in ALPHA)]]
-  - [https://github.com/BMHLab/MATLAB-connectome-intro/wiki/00.-NSB-Programming-Courses-(in-ALPHA)#introduction-to-programming](asd)
-- Working on the Cluster
-  - [[MASSIVE HPC clusters]]
-  - [[Working on the Cluster]]
+- 0.0 [[NSB Programming Courses (in ALPHA)]]
+- 1.0 [[Working on the Cluster]]
+  - 1.1 [[MASSIVE and HPC clusters]]
+  - 1.2 [[Linux and bash scripting]]
+- 2.0 Programming Languages
+  - 2.1 [[Python]]
+  - 2.2 [[MATLAB]]
+  - 2.3 [[R and RStudio]]
+- 3.0 Other Common Analysis Tools
+  - 3.1 [[FreeSurfer]]
+  - 3.2 [[FSL]]
+  - 3.3 [[SLURM and Job Submission]]
+  - 3.4 [[git and GitHub]]
+- 4.0 Neuroimaging Tools and Packages
+- 5.0 Specialist Tools
+  - 5.1 [[Mplus]]
+  - 5.2 [[Julia]]
+  
