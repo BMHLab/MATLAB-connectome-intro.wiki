@@ -23,6 +23,7 @@ Option 1: via GUI
 
         * Login to MASSIVE desktop
         * Go To Applications > General Scientific > MATLAB
+![example_sc](https://user-images.githubusercontent.com/98678665/229657492-b4962e79-6781-4fd5-a274-b942fbdcc647.png)
 
 
 
