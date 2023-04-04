@@ -24,6 +24,8 @@ Option 1: via GUI
         * Login to MASSIVE desktop
         * Go To Applications > General Scientific > MATLAB
 
+
+
 Option 2: via command line
 
 
