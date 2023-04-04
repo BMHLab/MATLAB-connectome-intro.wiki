@@ -1,5 +1,5 @@
 - [[00. NSB Programming Courses (in ALPHA)]]
-  - [00.-NSB-Programming-Courses-(in-ALPHA)#introduction-to-programming]
+  - [https://github.com/BMHLab/MATLAB-connectome-intro/wiki/00.-NSB-Programming-Courses-(in-ALPHA)#introduction-to-programming](asd)
 - Working on the Cluster
   - [[MASSIVE HPC clusters]]
   - [[Working on the Cluster]]
