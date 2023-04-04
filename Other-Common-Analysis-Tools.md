@@ -24,7 +24,7 @@ Conversion notes:
 ----->
 
 
-_You’ll probably have to learn all of these, but they can be learnt more gradually/on an as-needed basis _
+_You’ll probably have to learn all of these, but they can be learnt more gradually/on an as-needed basis_
 
 
 <table>
