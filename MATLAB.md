@@ -20,6 +20,7 @@ Option 2: via command line
 - Right click > Open in terminal
 - Type `module load matlab/r2022b`
 - Type `matlab &`
+
 ![MATLAB MASSIVE terminal](https://user-images.githubusercontent.com/98678665/229658260-4ef151da-b0ed-4748-9d32-9f3bf07345ed.png)
 
 ## MATLAB on your own computer
