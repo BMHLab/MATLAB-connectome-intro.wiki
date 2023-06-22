@@ -2,6 +2,7 @@
 - 1.0 [[Working on the Cluster]]
   - 1.1 [[MASSIVE and HPC clusters]]
   - 1.2 [[Linux and bash scripting]]
+  - 1.3 [[Linux bash cheat sheet]]
 - 2.0 [[Programming Languages]]
   - 2.1 [[Python]]
   - 2.2 [[MATLAB]]
