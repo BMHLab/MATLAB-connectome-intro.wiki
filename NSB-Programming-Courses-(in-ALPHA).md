@@ -54,3 +54,5 @@ What happens when your code goes wrong? There are various ways to fix code. You 
 * **Google and StackOverflow**: godsends to programmers of all ages around the world. 
 * **(NEW) Use ChatGPT to help**: but users beware - ChatGPT will sometimes give code alternatives that will not work. At the end of the day, it’s best to know what the code is doing: if things go wrong, you can more effectively debug scripts, reproduce results and justify your analyses. 
     * Sometimes you can tell it that it’s first answer is wrong, and it will spontaneously correct itself 🙃
+
+![](https://i.imgflip.com/3y8ca1.jpg)
