@@ -35,23 +35,11 @@ When running software on MASSIVE specifically, you’ll often need to load speci
 <p>
 The <a href="https://beta.cloud.cvl.org.au/login">Strudel web client</a> (currently in beta) is the simplest method of opening a desktop and what we recommend for beginners. 
 <p>
-See the section below on 
-
-<p id="gdcalert1" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: undefined internal link (link text: "getting started on MASSIVE"). Did you generate a TOC with blue links? </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert2">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-<a href="#heading=h.j5vullza8a9v">getting started on MASSIVE</a>. 
+See the section below on getting started on MASSIVE. 
    </td>
    <td>Before you run any software, you’ll need to be familiar with the basic syntax of bash. 
 <p>
-<a href="https://andysbrainbook.readthedocs.io/en/latest/unix/Unix_Intro.html">Andy’s Brain Book</a> provides an intro to bash for Linux/Unix with an emphasis on how this can be used to run relevant neuroimaging software you might use. When using the brain book, you’ll need to launch a MASSIVE desktop and then open the terminal (see 
-
-<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: undefined internal link (link text: "here"). Did you generate a TOC with blue links? </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-<a href="#heading=h.j5vullza8a9v">here</a>). There are a few small modifications you’ll have to make when using the brain book tutorials on MASSIVE - see 
-
-<p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: undefined internal link (link text: "here"). Did you generate a TOC with blue links? </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-<a href="#heading=h.e547hqz1lmm4">here</a>. 
+<a href="https://andysbrainbook.readthedocs.io/en/latest/unix/Unix_Intro.html">Andy’s Brain Book</a> provides an intro to bash for Linux/Unix with an emphasis on how this can be used to run relevant neuroimaging software you might use. When using the brain book, you’ll need to launch a MASSIVE desktop and then open the terminal. There are a few small modifications you’ll have to make when using the brain book tutorials on MASSIVE - see here. 
 <ul>
 
 <li>Lessons 1-4 will cover general commands for navigating file systems and directory trees. 
