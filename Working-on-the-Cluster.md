@@ -35,7 +35,7 @@ When running software on MASSIVE specifically, you’ll often need to load speci
 <p>
 The <a href="https://beta.cloud.cvl.org.au/login">Strudel web client</a> (currently in beta) is the simplest method of opening a desktop and what we recommend for beginners. 
 <p>
-See the section below on getting started on MASSIVE. 
+See section 1.1 on getting started on MASSIVE. 
    </td>
    <td>Before you run any software, you’ll need to be familiar with the basic syntax of bash. 
 <p>
