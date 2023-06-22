@@ -48,3 +48,24 @@ See the section below on getting started on MASSIVE.
   </tr>
 </table>
 
+# A Brief Intro to MASSIVE
+
+1. Go to https://beta.cloud.cvl.org.au/login 
+![](https://github.com/BMHLab/MATLAB-connectome-intro/wiki/images/Picture1.png)
+
+2. Select CVL and click Login
+3. Sign in via AAF and use your regular Monash credentials
+4. Click Desktop on the left
+
+
+5. Under the ‘Launch Desktop’ heading, choose a desktop to use - for beginners we suggest P4 (or alternatively Single T4). Click Launch.
+
+6. Under ‘Pending/Running Desktops’ click connect, and your MASSIVE session should open in a new tab.
+
+7. When you sign in, you will see the MASSIVE desktop
+
+
+You can see a handy little ‘time left’ box. You can also see the shortcut bar with ‘Applications’, ‘Places’, ‘System’, and three icons for the file explorer, the terminal, and the Firefox internet browser. You should click on each of these icons to see what they do. 
+
+You will end up getting very familiar with the terminal. You can also right-click on the desktop (or in the file explorer) and use the ‘Open a Terminal’ option to open a terminal. 
+
