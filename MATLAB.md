@@ -12,6 +12,7 @@ For every MATLAB feature in general, and for graphics in particular, the usefuln
 Option 1: via GUI
 - Login to MASSIVE desktop
 - Go To Applications > General Scientific > MATLAB
+
 ![MATLAB MASSIVE GUI](https://user-images.githubusercontent.com/98678665/229658097-7435cc12-8ff0-4859-9b15-22c8a2bff998.png)
 
 Option 2: via command line
