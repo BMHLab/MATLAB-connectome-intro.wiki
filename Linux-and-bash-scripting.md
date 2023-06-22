@@ -7,4 +7,6 @@ Lesson 2
 - Right-click on the desktop again > ‘Open a Terminal’ 
 - Then follow the instructions using `ls`, `cp`, `mv`, `rm`
 - Alternatively, you can use the text editor in MASSIVE by going to Applications > Full List of Apps > gedit
+
+
 Lesson 4 // TODO need to give instructions re. FSL as this cannot be downloaded
