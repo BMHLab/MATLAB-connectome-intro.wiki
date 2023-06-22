@@ -39,7 +39,7 @@ See the section below on getting started on MASSIVE.
    </td>
    <td>Before you run any software, you’ll need to be familiar with the basic syntax of bash. 
 <p>
-<a href="https://andysbrainbook.readthedocs.io/en/latest/unix/Unix_Intro.html">Andy’s Brain Book</a> provides an intro to bash for Linux/Unix with an emphasis on how this can be used to run relevant neuroimaging software you might use. When using the brain book, you’ll need to launch a MASSIVE desktop and then open the terminal. There are a few small modifications you’ll have to make when using the brain book tutorials on MASSIVE - see here. 
+<a href="https://andysbrainbook.readthedocs.io/en/latest/unix/Unix_Intro.html">Andy’s Brain Book</a> provides an intro to bash for Linux/Unix with an emphasis on how this can be used to run relevant neuroimaging software you might use. When using the brain book, you’ll need to launch a MASSIVE desktop and then open the terminal. There are a few small modifications you’ll have to make when using the brain book tutorials on MASSIVE - see section 1.2. 
 <ul>
 
 <li>Lessons 1-4 will cover general commands for navigating file systems and directory trees. 
