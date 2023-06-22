@@ -74,50 +74,34 @@ subjects <- array(as.character(c(101,102,103,104,105,106,107,108)))
 It is important that you annotate your code as you go. This is incredibly important – you may revisit the code in 6 months’ time and not remember what you were doing – annotating will save you. To annotate, begin a line with the # symbol; all characters after the # will be ignored by _RStudio_, and what you write will not pollute your coding space.
 
 ```
-#I have 8 of my participants who I want to do a brain extraction of above; e.g. subject101 – subject108. I have converted each of the elements in this array to characters so R can go looking for their files as in below:
+#I have 8 of my participants who I want to do a brain extraction of above; e.g. subject101 – subject108. 
+#I have converted each of the elements in this array to characters so R can go looking for their files as in below:
 
 for (subject in subjects){
 
-
-    #First, I will load each of the participant’s raw nifti images into _RStudio_. I am using the readnii function from the oronifti package to load the nifty files. I am using paste0 to concatenate the file paths with each subject (e.g. sub101, then sub102) in the list ‘subjects’ (101,102,103, etc)
-
-
-     
-
+    #First, I will load each of the participant’s raw nifti images into _RStudio_. 
+	#I am using the readnii function from the oronifti package to load the nifty files. 
+	#I am using paste0 to concatenate the file paths with each subject (e.g. sub101, then sub102) in the list ‘subjects’ (101,102,103, etc)
 
     raw_nifti = readnii(paste0("/home/tconstab1/kg98_scratch/Toby/MBBP /raw/",subject,"_raw /mri/adni.nii"))
 
- 
+	#We will then run `robex ` to perform the skull stripping for each of the nifti files
 
-#We will then run `robex ` to perform the skull stripping for each of the nifti files
+	extracted_raw_nifti = robex(raw_nifti)
 
- extracted_raw_nifti = robex(raw_nifti)
-
-           	
-
-           	#I then specify the file path of where I want the output to be save
-
-
-    output_directory=paste0 (paste0("/home/tconstab1/kg98_scratch/Toby/MBBP /robex/",subject,"_robex /”subject”robex.nii"))
-
-
-     
-
+   	#I then specify the file path of where I want the output to be save
+	output_directory=paste0 (paste0("/home/tconstab1/kg98_scratch/Toby/MBBP /robex/",subject,"_robex /”subject”robex.nii"))
 
     #I then save the robex’d image to the output directory
-
-writeNIfTI(extracted_raw_nifti, output_directory, gzipped=TRUE, onefile=TRUE)
+	writeNIfTI(extracted_raw_nifti, output_directory, gzipped=TRUE, onefile=TRUE)
 
 } 
 #DO NOT FORGET TO END WITH } !!
 ```
- 
-More on for loops and conditionals in R
-[How to Use If-Else Statements and Loops in R – Dataquest](https://www.dataquest.io/blog/control-structures-in-r-using-loops-and-if-else-statements/)
 
+# More info
+More on for loops and conditionals in R: [How to Use If-Else Statements and Loops in R – Dataquest](https://www.dataquest.io/blog/control-structures-in-r-using-loops-and-if-else-statements/)
  
 There are a few online courses for using RStudio for psych and neuroimaging stats (incl for producing graphs / other visuals). Here are a few:
 - [Learning statistics with R: A tutorial for psychology students and other beginners. (Version 0.6.1)](https://learningstatisticswithr.com/book/)
 - [Neuroimaging Analysis within R](https://johnmuschelli.com/imaging_in_r/)
-
- 
