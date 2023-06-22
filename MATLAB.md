@@ -30,8 +30,11 @@ Follow the Monash Uni instructions here: [https://www.monash.edu/esolutions/soft
 ## [Get Started with MATLAB](https://au.mathworks.com/help/matlab/getting-started-with-matlab.html) (~30-60mins) 
 This tutorial from MathWorks provides an introduction to the graphical user interface (GUI), matrices and arrays, text and characters, generating plots, and making functions and scripts - all the basics you need to get started reading and writing code. You should be very familiar with all the content covered in this short course. 
 
+Alternatively, Mathworks has the [same content presented with videos](https://matlabacademy.mathworks.com/details/matlab-onramp/gettingstarted) ~1-2 hours
+
 ## [The Basics of Plotting in MATLAB](https://projects.iq.harvard.edu/files/acmg/files/doc_gsf_matlab_plotting.pdf) (~10-20 mins)
 A super short and concise tutorial to provide some introductions to plotting in 2-D and 3-D. Highly recommend!
+
 You can have a look at the [MathWorks Graphics Intro page](https://au.mathworks.com/help/matlab/graphics.html) for some further details if you want. 
 
 ## [Get Started with Data Analysis, Figures, and Brain Visualisations](https://github.com/BMHLab/MATLAB-connectome-intro) (~30-60 mins)
@@ -39,32 +42,25 @@ This tutorial from our labs provides an introduction to visualisaing data in MAT
 
 
 # Applications in Neuroimaging
-## Introduction to data analysis   
-
-
 ## Freesurfer in MATLAB
-
-
-## GifTi
-
-
-
-## NBS
-
-
-## SPM
-
-
-# Useful Libraries
-- [BMH_utils_matlab ](https://github.com/BMHLab/BMH_utils_matlab): Useful functions from the lab, including for brain data visualisation
-- [plotSurfaceRoiBoundary](https://github.com/StuartJO/plotSurfaceROIBoundary): For visualisation of data on the brain surface
-- [cifti-matlab](https://github.com/Washington-University/cifti-matlab): For reading [CIFTI data](https://mandymejia.com/2015/08/10/a-laymans-guide-to-working-with-cifti-files/) like `XXX.dscalar.nii` files.
-- [gifti](https://github.com/gllmflndn/gifti): For reading GIFTI data like `XXX.gii` files. 
-- [toolbox-graph](https://github.com/gpeyre/matlab-toolboxes/tree/master/toolbox_graph): which contains the hekpful files `compute_mesh_laplacian.m` (related to eigenmodes) and `read_vtk.m` (for reading in surface files).
 - [FreeSurfer runtime in MATLAB](https://github.com/freesurfer/freesurfer/tree/dev/matlab): for reading many FreeSurfer file formats like `.annot` files (`read_annotation.m`), `.curv` (`read_curv.m`), etc.
 
+## Brain Visualisations
+- [plotSurfaceRoiBoundary](https://github.com/StuartJO/plotSurfaceROIBoundary): For visualisation of data on the brain surface
+- [BMH_utils_matlab ](https://github.com/BMHLab/BMH_utils_matlab): Useful functions from the lab, including for brain data visualisation
+
+## Using CIFTI Data
+- [cifti-matlab](https://github.com/Washington-University/cifti-matlab): For reading [CIFTI data](https://mandymejia.com/2015/08/10/a-laymans-guide-to-working-with-cifti-files/) like `XXX.dscalar.nii` files.
+
+## Using GIFTI Data
+- [gifti](https://github.com/gllmflndn/gifti): For reading GIFTI data like `XXX.gii` files. 
+
+# Other Useful Libraries
+- [BMH_utils_matlab ](https://github.com/BMHLab/BMH_utils_matlab): Useful functions from the lab, including for brain data visualisation
+- [toolbox-graph](https://github.com/gpeyre/matlab-toolboxes/tree/master/toolbox_graph): which contains the hekpful files `compute_mesh_laplacian.m` (related to eigenmodes) and `read_vtk.m` (for reading in surface files).
+- [NBS](https://sites.google.com/site/bctnet/network-based-statistic-toolbox) (Brain Connectivity Toolbox) for analysing all subnetworks of edges
+- [SPM](https://andysbrainbook.readthedocs.io/en/latest/SPM/SPM_Short_Course/SPM_fMRI_Intro.html) for fMRI analysis
+- [Gradient based analyses](https://brainspace.readthedocs.io/en/latest/pages/matlab_doc/index.html), which also includes examples for loading and plotting fMRI data and FC
 
 # Advanced Techniques
 - You'll find some more advanced techniques on the MathWorks help pages, e.g. [data importing and analysis](https://au.mathworks.com/help/matlab/data-import-and-analysis.html), [debugging and testing](https://au.mathworks.com/help/matlab/software-development.html).
-
-
