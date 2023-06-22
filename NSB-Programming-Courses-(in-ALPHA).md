@@ -36,7 +36,6 @@ _Programming Is a Creative Activity_
     1. This first section (here) contains a few introductory notes. 
     2. The following pages have large tables of lists for the common tools that we use. These tables are introduction/dot points of the full breadth of information. It seems like a lot, but you will pick it up quickly with practice. The information presented is a combination of (i) clear and efficient tutorials on the web; and (ii) tutorials developed within the lab. They are listed approximately in order of what to learn: first, interacting with MASSIVE; then, choosing a particular language; then, furthering your analytic techniques. 
     3. The end of the document contains separate sections that expound on the content covered in the tables. Generally, these sections will be content written by and for the lab. 
-3. Throughout this document, the mandatory content is highlighted in red. You need to have a close look at the material covered in these areas and this knowledge is fundamental to the analyses we do. 
 
 
 ### Programming primers
