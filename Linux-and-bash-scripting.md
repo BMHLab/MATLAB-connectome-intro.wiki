@@ -1,17 +1,3 @@
-<table>
-  <tr>
-   <td>Command
-   </td>
-   <td>Function
-   </td>
-   <td>Examples
-   </td>
-   <td>Common Flags
-   </td>
-  </tr>
-</table>
-
-
 $pwd
 
 
