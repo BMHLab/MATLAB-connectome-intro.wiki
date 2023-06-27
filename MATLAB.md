@@ -32,14 +32,25 @@ This tutorial from MathWorks provides an introduction to the graphical user inte
 
 Alternatively, Mathworks has the [same content presented with videos](https://matlabacademy.mathworks.com/details/matlab-onramp/gettingstarted) ~1-2 hours
 
+You should be very familiar with all the content covered in this tutorial. You should be able to generate and manipulate matrices, and make simple plots like these: 
+
+![plot 1.0](https://au.mathworks.com/help/examples/matlab/win64/GS2DAnd3DPlotsExample_04.png)
+
 ## [The Basics of Plotting in MATLAB](https://projects.iq.harvard.edu/files/acmg/files/doc_gsf_matlab_plotting.pdf) (~10-20 mins)
 A super short and concise tutorial to provide some introductions to plotting in 2-D and 3-D. Highly recommend!
 
 You can have a look at the [MathWorks Graphics Intro page](https://au.mathworks.com/help/matlab/graphics.html) for some further details if you want. 
 
+You should be very familiar with all the content covered in this tutorial. You should be able to generate multiple plots, and make more complex 3-D plots like these: 
+
+![plot 2.0](https://au.mathworks.com/help/examples/matlab/win64/GS2DAnd3DPlotsExample_05.png)
+
 ## [Get Started with Data Analysis, Figures, and Brain Visualisations](https://github.com/BMHLab/MATLAB-connectome-intro) (~30-60 mins)
 This tutorial from our labs provides an introduction to visualisaing data in MATLAB, including graphs, heatmaps, and 3-D interactive brain visualisations. It also shows how to install libraries from GitHub and NITRC and use of the MATLAB path. You can follow the course through the instructions in the README and the comments in `MATLAB_connectome_intro.m`. You should be very familiar with all the content covered in this short course. 
 
+You should be used to working with matrices, importing and exporting data, and visualising data on brain surfaces like these: 
+
+![plot 3.0](https://raw.githubusercontent.com/StuartJO/plotSurfaceROIBoundary/master/figures/Example1.png)
 
 # Applications in Neuroimaging
 ## Freesurfer in MATLAB
