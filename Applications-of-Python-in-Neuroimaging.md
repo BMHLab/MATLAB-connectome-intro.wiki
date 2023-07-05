@@ -49,10 +49,6 @@ These are some additional lessons that showcase what can be achieved in Python f
 
 * Warning: more complex than previous resources
 
-[Machine Learning in Python](https://www.fun-mooc.fr/en/courses/machine-learning-python-scikit-learn/)
-
-* Semi-introductory course to Python with an emphasis on ML. 
-
 [Gradient analyses in Python](https://brainspace.readthedocs.io/en/latest/python_doc/auto_examples/index.html) 
 
 
