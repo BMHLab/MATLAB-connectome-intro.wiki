@@ -14,7 +14,11 @@
   - 3.1 [[BIDS]]
   - 3.2 [[FreeSurfer]]
   - 3.3 [[FSL]]
-  - 3.4 [[fMRIPrep]]
+  - 3.4 [[Connectome Workbench/wb_command]]
+  - 3.5 [[fMRIPrep]]
+  - 3.6 [[QSIPrep]]
+  - 3.7 [[MICApipe]]
+  - 3.8 [[MRIQC]]
 - 4.0 Specialist Tools
   - 4.1 [[Mplus]]
   - 4.2 [[Julia]]
