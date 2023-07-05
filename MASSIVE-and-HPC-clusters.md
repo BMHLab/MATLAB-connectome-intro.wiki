@@ -1,5 +1,3 @@
-# MASSIVE/HPC clusters
-
 ## Introduction
 As computational neuroscientists, the work we do can get computationally demanding. To facilitate this, we (and many other labs) will use what is called a High-Performance Computing (HPC) cluster. 
 
