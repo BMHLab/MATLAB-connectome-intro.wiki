@@ -26,7 +26,7 @@ Most other plotting tools (including ones listed below) are built upon Matplotli
 * The material is taught with an emphasis on data science, which may be useful for broader industry careers and avenues outside of academia (although it's still helpful for academia too)
 
 
-### [France Universite Numerique (FUN)](https://www.fun-mooc.fr/en/courses/machine-learning-python-scikit-learn/)
+### [France Universite Numerique (FUN)](https://www.fun-mooc.fr/en/courses/machine-learning-python-scikit-learn/) ~20-30 hours
 
 * Semi-introductory course to Python with an emphasis on machine learning. 
 
