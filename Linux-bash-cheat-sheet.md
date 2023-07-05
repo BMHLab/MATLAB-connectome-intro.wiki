@@ -121,7 +121,7 @@ for ${variable} in ${list of values}; do <some particular commands>; done
 #### Applied Use
 * Suppose you have a list of subject IDs saved to a text file "subject_list.txt"
 
-for subjectID in ``cat subject_list.txt``; do echo $subjectID; done
+for subjectID in /`cat subject_list.txt/`; do echo $subjectID; done
 
 * will concatenate this text file and return every subject ID listed within.
 
