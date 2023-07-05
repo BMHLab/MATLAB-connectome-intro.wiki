@@ -107,9 +107,9 @@ for ${variable} in ${list of values}; do <some particular commands>; done
 * This is the general structure of a for loop in bash
 * e.g., for i in 1 2 3; do echo $i; done
 * This will print each value of $i in a new line in your terminal:
-* 1
-* 2
-* 3
+1
+2
+3
 
 * These for loops can have useful applications when running code across an entire dataset.
 * For example, suppose you have a list of subject IDs saved to a text file "subject_list.txt". Running:
@@ -117,6 +117,7 @@ for subjectID in `cat subject_list.txt`; do echo $subjectID; done
 * will concatenate this text file and return every subject ID listed within.
 
 * This can then be used in more complex commands, for example:
+
 for subjectID in `cat subject_list.txt`; do recon-all $subjectID -all; done
 * will run each subject through FreeSurfer's recon-all processing pipeline. 
 
