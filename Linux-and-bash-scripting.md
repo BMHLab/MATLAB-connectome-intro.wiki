@@ -26,12 +26,3 @@ Andy’s Brain Book provides an excellent introduction to Unix and is neuroimagi
 - Alternatively, you can use the text editor in MASSIVE by going to Applications > Full List of Apps > gedit
 
 #### Lesson 4 // TODO need to give instructions re. FSL as this cannot be downloaded
-
-## VirtualGL
-
-This is a graphics library for Unix/Linux that is needed when running some software on a MASSIVE desktop
-Many visualisation tools will fail if you haven’t loaded the virtualgl module and added ‘vglrun’ before your command
-
-* e.g., vglrun freeview […]
-
-This detail isn’t included in some of the attached tutorials on external websites or their example code, so make sure to include this where necessary when running code on MASSIVE
