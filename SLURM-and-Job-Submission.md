@@ -13,7 +13,7 @@ Providing certain arguments within your job script can also help SLURM allocate 
 
 #SBATCH --account=
 
-* This manages which project the job is submitted to. We use kg98
+* This manages which project the job is submitted to. We typically use kg98.
 
 #SBATCH --job-name=
 
@@ -24,7 +24,9 @@ Providing certain arguments within your job script can also help SLURM allocate 
 * The maximum time your job will run. The job will end normally if your script finishes in less time than specified, but the job will be killed if it goes beyond this time
 
 #SBATCH --ntasks=
+
 #SBATCH --cpus-per-task=
+
 #SBATCH --mem-per-cpu=
 
 * These options control how much memory and how many resources are allocated to your job. Higher values can make your job spend more time in the queue, but not requesting enough can make your job fail due to a segmentation fault and not enough available memory.
