@@ -60,24 +60,6 @@ It might be good to check it out to fill in the gaps in your knowledge
 # Applications in Neuroimaging
 
 ## Lesson One: Introduction to MRI in Python ~1 hour
-Specifically, you should complete:
-Section 3: Anatomy of a NIfTI
-Section 5: Exploring open MRI datasets
-The other sections can provide a general overview of basic neuroimaging principles, but these two sections provide the best hands-on introduction to basic neuroimaging in Python
-Next, complete these more detailed lessons as needed depending on what modality you’re working with:
-sMRI analysis in Python
-fMRI analysis in Python
-dMRI analysis in Python
-Finally, familiarise yourself with some general purpose plotting tools in python via nilearn.plotting, including plotting of:
-Volumetric data
-Surface data
-FC matrices
-fMRI carpet plots
-
-OPTIONAL (Complete if relevant to your project)
-
-MRI preprocessing pipelines in Python (warning: more complex than previous resources)Gradient analyses in Python (also includes examples for loading and plotting fMRI data and FC)
---
 
 Start here: [Introduction to MRI in Python](https://carpentries-incubator.github.io/SDC-BIDS-IntroMRI/) ~1 hour
 Specifically, you should complete:
