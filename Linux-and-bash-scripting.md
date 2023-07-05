@@ -8,7 +8,9 @@ When running software on MASSIVE specifically, you’ll often need to load speci
 
 ## The Basics
 
-Andy’s Brain Book provides an excellent introduction to Unix and is neuroimaging focussed. We suggest using this to familiarise yourself with Linux/bash. See the intro [here](https://andysbrainbook.readthedocs.io/en/latest/unix/Unix_Intro.html). There are a few things you will have to do slightly differently when using MASSIVE.
+Before you run any software, you’ll need to be familiar with the basic syntax of bash. 
+
+Andy’s Brain Book provides an excellent introduction to Unix through a neuroimaging lens. We suggest using this to familiarise yourself with Linux/bash. See the intro [here](https://andysbrainbook.readthedocs.io/en/latest/unix/Unix_Intro.html). 
 
 
 * Lessons 1-4 will cover general commands for navigating file systems and directory trees. 
@@ -17,7 +19,10 @@ Andy’s Brain Book provides an excellent introduction to Unix and is neuroimagi
 
 * Lessons 7-9 will cover writing and running scripts that will allow you to interact with your data, run your analyses, or anything else you wish to do with your code
 
+
 ### MASSIVE-specific adaptations
+
+Because of the way MASSIVE is arranged, there are a few things you will have to do slightly differently when following this tutorial on MASSIVE.
 
 #### Lesson 2
 - Right-click on the desktop > ‘Create a File’ > name it ‘myFile.txt’
