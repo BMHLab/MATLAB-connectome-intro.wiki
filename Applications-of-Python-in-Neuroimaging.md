@@ -1,6 +1,6 @@
 ## Applications in Neuroimaging
 
-### Lesson One: Introduction to MRI in Python
+### Lesson One: Introduction to analysing MRI in Python
 
 [Review this beginner's introduction to MRI in Python](https://carpentries-incubator.github.io/SDC-BIDS-IntroMRI/). Specifically, you should complete:
 
