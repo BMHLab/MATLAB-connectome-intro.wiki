@@ -66,10 +66,12 @@ Specifically, you should complete:
 Section 3: Anatomy of a NIfTI
 Section 5: Exploring open MRI datasets
 The other sections can provide a general overview of basic neuroimaging principles, but these two sections provide the best hands-on introduction to basic neuroimaging in Python
+
 Next, complete these more detailed lessons as needed depending on what modality you’re working with:
 [sMRI analysis in Python](https://carpentries-incubator.github.io/SDC-BIDS-sMRI/)
 [fMRI analysis in Python](https://carpentries-incubator.github.io/SDC-BIDS-fMRI/)
 [dMRI analysis in Python](https://carpentries-incubator.github.io/SDC-BIDS-dMRI/index.html)
+
 Finally, familiarise yourself with some general purpose plotting tools in python [via nilearn.plotting](https://nilearn.github.io/dev/auto_examples/01_plotting/index.html), including plotting of:
 [Volumetric data](https://nilearn.github.io/dev/auto_examples/01_plotting/plot_visualization.html#sphx-glr-auto-examples-01-plotting-plot-visualization-py)
 [Surface data](https://nilearn.github.io/dev/auto_examples/01_plotting/plot_3d_map_to_surface_projection.html#sphx-glr-auto-examples-01-plotting-plot-3d-map-to-surface-projection-py)
