@@ -132,7 +132,7 @@ for subjectID in `cat subject_list.txt`; do recon-all $subjectID -all; done
 
 * will run each subject through FreeSurfer's recon-all processing pipeline. 
 
-* Note: These for loops run everything SERIALLY. 
+#### Note: These for loops run everything SERIALLY
 * This means you need to wait for the first value in the loop to finish running before the next value will run.
 * Basically, everything runs one at a time, which can be slow in some bigger datasets. 
 * To run everything in PARALLEL, consider using a job array in SLURM.
