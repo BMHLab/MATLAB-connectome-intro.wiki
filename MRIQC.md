@@ -3,4 +3,5 @@
 Requires BIDS organised data
 
 We’ve developed an adapted QC pipeline that includes MRIQC’s image quality metrics (IQMs) with scripts on kg98
-~/kg98/aholmes/freesurfer_holmesQC
+
+* ~/kg98/aholmes/freesurfer_holmesQC
