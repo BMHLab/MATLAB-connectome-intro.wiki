@@ -95,10 +95,12 @@ echo ${variable}
 These variables can then be used in subsequent commands. For example:
 
 export DirName=test
+
 mkdir $DirName
+
 mkdir ${DirName}2
 
-* Will result in creating two directories, one titled "test" and another titled "test2"
+* Will create two directories, one titled "test" and another titled "test2"
 * Curly brackets or quotes can be used when calling variable names to help separate the variable name from the rest of the string
 * This is why mkdir ${DirName}2 would create a directory titled test2, while mkdir $DirName2 would not (as the second instance would unsuccessfully try to find a variable called "DirName2" that does not exist
 
@@ -107,18 +109,24 @@ for ${variable} in ${list of values}; do <some particular commands>; done
 * This is the general structure of a for loop in bash
 * e.g., for i in 1 2 3; do echo $i; done
 * This will print each value of $i in a new line in your terminal:
+
 1
+
 2
+
 3
 
 * These for loops can have useful applications when running code across an entire dataset.
 * For example, suppose you have a list of subject IDs saved to a text file "subject_list.txt". Running:
+
 for subjectID in `cat subject_list.txt`; do echo $subjectID; done
+
 * will concatenate this text file and return every subject ID listed within.
 
 * This can then be used in more complex commands, for example:
 
 for subjectID in `cat subject_list.txt`; do recon-all $subjectID -all; done
+
 * will run each subject through FreeSurfer's recon-all processing pipeline. 
 
 * Note: These for loops run everything in SERIAL. 
