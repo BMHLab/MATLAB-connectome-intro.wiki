@@ -12,3 +12,7 @@ Or this more comprehensive course on [Python for neuroscience](https://pyforneur
 This course does not include videos
 It covers basics from variables and loops, to data manipulation and statistics.
 It might be good to check it out to fill in the gaps in your knowledge
+
+## [Python Cheat Sheet](https://miykael.github.io/nipype_tutorial/notebooks/resources_python_cheat_sheet.html)
+
+Basic guide that covers types of variables, lists, dicts, functions, numpy, matplotlib, etc.
