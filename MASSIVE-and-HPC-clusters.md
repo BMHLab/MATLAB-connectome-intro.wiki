@@ -44,6 +44,7 @@ See the section below on getting started on MASSIVE.
 <li>Each node has a login queue based on the availability of resources, with the heavy compute nodes sometimes taking longer to connect to. If you find you’re waiting in the queue for ages, try connecting to a different node and let someone in the team know if you’re still struggling to access a desktop
 
 <li>Software on MASSIVE is downloaded and installed as modules. See here for a [list of installed MASSIVE modules](https://docs.massive.org.au/M3/software/m3availablemodules.html)
+
 </li>
 </ul>
    </td>
