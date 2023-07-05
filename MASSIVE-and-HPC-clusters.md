@@ -10,7 +10,7 @@
   <tr>
    <td><strong>Principles and Philosophy</strong>
    </td>
-   <td>As computational euroscientists, the work we do can get computationally demanding. To facilitate this, we (and many other labs) will use what is called a High-Performance Computing (HPC) cluster. 
+   <td>As computational neuroscientists, the work we do can get computationally demanding. To facilitate this, we (and many other labs) will use what is called a High-Performance Computing (HPC) cluster. 
 <p>
 Our cluster is called <a href="https://docs.massive.org.au/">MASSIVE</a>, and it consists of many interconnected nodes which function similar to your laptop or desktop PC, but at a much larger scale. 
 <p>
