@@ -3,8 +3,8 @@
 ## General use
 The [FS wiki](https://surfer.nmr.mgh.harvard.edu/fswiki) has many tutorials for the different commands in FreeSurfer
 
-## Recon-all
-The most important command is [recon-all](https://surfer.nmr.mgh.harvard.edu/fswiki/recon-all) which manages the full cortical surface reconstruction pipeline
+## [Recon-all](https://surfer.nmr.mgh.harvard.edu/fswiki/recon-all)
+The most important command is recon-all which manages the full cortical surface reconstruction pipeline
 
 * This can be broken down into autorecon1, autorecon2, and autorecon3 depending on which stage of the pipeline you want to run (or re-run), but recon-all -all will run everything too
 
