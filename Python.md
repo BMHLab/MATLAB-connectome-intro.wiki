@@ -34,7 +34,7 @@ To use PyCharm:
 To use Spyder/conda:
 I WILL ADD THIS AFTER DINNER
 
-## MATLAB on your own computer
+## Python on your own computer
 - Download the base Python language [here](https://www.python.org/downloads/)
 Any version should be fine, but we recommend at least 3.7+ for most neuroimaging packages
 - Choose and download your IDE:
@@ -59,11 +59,24 @@ It might be good to check it out to fill in the gaps in your knowledge
 
 # Applications in Neuroimaging
 
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-59c8fc5c-7fff-618d-9034-bf8f2f231ad0"><div dir="ltr" style="margin-left:0pt;" align="left">
+## Lesson One: Introduction to MRI in Python ~1 hour
+Specifically, you should complete:
+Section 3: Anatomy of a NIfTI
+Section 5: Exploring open MRI datasets
+The other sections can provide a general overview of basic neuroimaging principles, but these two sections provide the best hands-on introduction to basic neuroimaging in Python
+Next, complete these more detailed lessons as needed depending on what modality you’re working with:
+sMRI analysis in Python
+fMRI analysis in Python
+dMRI analysis in Python
+Finally, familiarise yourself with some general purpose plotting tools in python via nilearn.plotting, including plotting of:
+Volumetric data
+Surface data
+FC matrices
+fMRI carpet plots
 
-Start here: Introduction to MRI in Python ~1 hourSpecifically, you should complete:Section 3: Anatomy of a NIfTISection 5: Exploring open MRI datasetsThe other sections can provide a general overview of basic neuroimaging principles, but these two sections provide the best hands-on introduction to basic neuroimaging in PythonNext, complete these more detailed lessons as needed depending on what modality you’re working with:sMRI analysis in PythonfMRI analysis in PythondMRI analysis in PythonFinally, familiarise yourself with some general purpose plotting tools in python via nilearn.plotting, including plotting of:Volumetric dataSurface dataFC matricesfMRI carpet plotsOPTIONAL (Complete if relevant to your project)MRI preprocessing pipelines in Python (warning: more complex than previous resources)Gradient analyses in Python (also includes examples for loading and plotting fMRI data and FC)
+OPTIONAL (Complete if relevant to your project)
+
+MRI preprocessing pipelines in Python (warning: more complex than previous resources)Gradient analyses in Python (also includes examples for loading and plotting fMRI data and FC)
 --
 
 
