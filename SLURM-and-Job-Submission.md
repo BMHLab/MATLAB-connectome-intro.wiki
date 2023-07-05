@@ -12,18 +12,28 @@ The command ‘sbatch <your_job.sh>’ will submit the script titled <your_job.s
 Providing certain arguments within your job script can also help SLURM allocate the job. These should be placed at the start of the shell script as ‘#SBATCH --[argument]’. [A full list of SBATCH options can be found here](https://slurm.schedmd.com/sbatch.html), but below are a few common ones:
 
 #SBATCH --account=
+
 * This manages which project the job is submitted to. We use kg98
+
 #SBATCH --job-name=
+
 * Naming your jobs can be helpful if you’re submitting multiple jobs at once that do different things
+
 #SBATCH --time=
+
 * The maximum time your job will run. The job will end normally if your script finishes in less time than specified, but the job will be killed if it goes beyond this time
+
 #SBATCH --ntasks=
 #SBATCH --cpus-per-task=
 #SBATCH --mem-per-cpu=
+
 * These options control how much memory and how many resources are allocated to your job. Higher values can make your job spend more time in the queue, but not requesting enough can make your job fail due to a segmentation fault and not enough available memory.
+
 #SBATCH --mail-user=
 #SBATCH --mail-type=
+
 * These options will notify you by email when your job successfully finishes or if your job fails
+
 
 # Advanced techniques
 
