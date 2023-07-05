@@ -92,8 +92,8 @@ echo ${variable}
 * Display and return a given variable
 * e.g., echo $i will return the value of your variable titled $i and print this output in your terminal
 
-These variables can then be used in subsequent commands
-* For example:
+These variables can then be used in subsequent commands. For example:
+
 export DirName=test
 mkdir $DirName
 mkdir ${DirName}2
