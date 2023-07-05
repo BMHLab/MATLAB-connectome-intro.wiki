@@ -1,5 +1,5 @@
 ## Python on MASSIVE 
-Step 1: Select your IDE of choice (Integrated Development Environment). 
+First, select your IDE of choice (Integrated Development Environment). 
 
 This is the software interface for Python that you’ll use to interact with your code. MASSIVE already has PyCharm and Spyder installed, so it’s easy to get started with these IDEs specifically when setting up your virtual environment (venv) on MASSIVE.
 
