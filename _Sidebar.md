@@ -5,7 +5,7 @@
   - 1.3 [[Linux bash cheat sheet]]
 - 2.0 [[Programming Languages]]
   - 2.1 [[Python]]
-    - 2.1.1 [[Python]]
+    - 2.1.1 [[Getting Set Up]]
     - 2.1.1 [[Python]]
     - 2.1.1 [[Python]]
   - 2.2 [[MATLAB]]
