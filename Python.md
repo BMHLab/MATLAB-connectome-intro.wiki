@@ -1,4 +1,4 @@
-# MATLAB
+# Python
 _Reproduced from [https://www.geeksforgeeks.org/python-language-advantages-applications/](https://www.geeksforgeeks.org/python-language-advantages-applications/)_
 
 Python is a high-level, interpreted, and general-purpose dynamic programming language that focuses on code readability. It generally has small programs when compared to Java and C. It was founded in 1991 by developer Guido Van Rossum. Python ranks among the most popular and fastest-growing languages in the world. Python is a powerful, flexible, and easy-to-use language. In addition, the python community is very active. It is used in many organizations as it supports multiple programming paradigms. It also performs automatic memory management.
@@ -8,7 +8,7 @@ Python is an open-source, general-purpose programming language run by a US not-f
 In neuroimaging, a lot of newer libraries and processing pipelines are being written in Python; particularly those using the BIDS framework. Familiarity with the syntax and structure of Python will help you understand these different tools, even if you aren't writing your own code in Python.
 
 # Getting Set Up (5 minutes)
-## MATLAB on MASSIVE 
+## Python on MASSIVE 
 Step 1: Select your IDE of choice (Integrated Development Environment). 
 
 This is the software interface for Python that you’ll use to interact with your code. MASSIVE already has PyCharm and Spyder installed, so it’s easy to get started with these IDEs specifically when setting up your virtual environment (venv) on MASSIVE.
