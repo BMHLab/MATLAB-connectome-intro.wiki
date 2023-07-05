@@ -1,16 +1,18 @@
 ## Introduction to Using Python
 
 ### [Python for neuroscience](https://pyforneuro.com/)
-This course does not include videos
-It covers basics from variables and loops, to data manipulation and statistics.
-It might be good to check it out to fill in the gaps in your knowledge
+
+* This course covers the basics of programming within Python through the lens of neuroscience and neuroimaging. 
+
+* It covers basics from variables and loops, to data manipulation and statistics.
 
 
 ## Visualisation tools within Python
 
-[Introduction to plotting and data visualisation in Python via Matplotlib](https://matplotlib.org/stable/tutorials/)
+### [Introduction to plotting and data visualisation in Python via Matplotlib](https://matplotlib.org/stable/tutorials/)
 
-Most other plotting tools (including ones listed below) are built upon Matplotlib, so these are important fundamentals
+* Most other plotting tools (including ones listed below) are built upon Matplotlib, so these are important fundamentals
+
 
 ## Other Useful Courses
 
