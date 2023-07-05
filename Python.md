@@ -79,10 +79,7 @@ OPTIONAL (Complete if relevant to your project)
 MRI preprocessing pipelines in Python (warning: more complex than previous resources)Gradient analyses in Python (also includes examples for loading and plotting fMRI data and FC)
 --
 
-
-</div></b><!--EndFragment-->
-</body>
-</html>Start here: [Introduction to MRI in Python](https://carpentries-incubator.github.io/SDC-BIDS-IntroMRI/) ~1 hour
+Start here: [Introduction to MRI in Python](https://carpentries-incubator.github.io/SDC-BIDS-IntroMRI/) ~1 hour
 Specifically, you should complete:
 Section 3: Anatomy of a NIfTI
 Section 5: Exploring open MRI datasets
