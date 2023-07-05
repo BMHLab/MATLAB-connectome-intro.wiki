@@ -82,6 +82,7 @@ Useful management command that will return the file storage quotas on kg98 or th
 ## Advanced
 
 ### Variables
+#### Defining variables
 export ${variable}=${some-value}
 or 
 ${variable}=${some-value}
@@ -92,7 +93,7 @@ echo ${variable}
 * Display and return a given variable
 * e.g., echo $i will return the value of your variable titled $i and print this output in your terminal
 
-These variables can then be used in subsequent commands. For example:
+#### Applications of variables in subsequent commands
 
 export DirName=test
 
@@ -105,23 +106,23 @@ mkdir ${DirName}2
 * This is why mkdir ${DirName}2 would create a directory titled test2, while mkdir $DirName2 would not (as the second instance would unsuccessfully try to find a variable called "DirName2" that does not exist
 
 ### For Loops
+#### General Use
 for ${variable} in ${list of values}; do <some particular commands>; done
 * This is the general structure of a for loop in bash
 * e.g., for i in 1 2 3; do echo $i; done
 * This will print each value of $i in a new line in your terminal:
 
 1
-
 2
-
 3
 
-* These for loops can have useful applications when running code across an entire dataset.
-* For example, suppose you have a list of subject IDs saved to a text file "subject_list.txt". Running:
+#### Applied Use
+* Suppose you have a list of subject IDs saved to a text file "subject_list.txt"
 
 for subjectID in `cat subject_list.txt`; do echo $subjectID; done
 
 * will concatenate this text file and return every subject ID listed within.
+
 
 * This can then be used in more complex commands, for example:
 
