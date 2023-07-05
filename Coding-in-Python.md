@@ -6,7 +6,7 @@ It covers basics from variables and loops, to data manipulation and statistics.
 It might be good to check it out to fill in the gaps in your knowledge
 
 
-### Visualisation tools within Python
+## Visualisation tools within Python
 
 [Introduction to plotting and data visualisation in Python via Matplotlib](https://matplotlib.org/stable/tutorials/)
 
