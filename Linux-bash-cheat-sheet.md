@@ -113,7 +113,9 @@ for ${variable} in ${list of values}; do <some particular commands>; done
 * This will print each value of $i in a new line in your terminal:
 
 1
+
 2
+
 3
 
 #### Applied Use
