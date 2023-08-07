@@ -65,7 +65,7 @@ To list all currently loaded modules
 `module list`
 
 To unload all currently loaded modules
-module purge
+`module purge`
 
 To see basic information for your chosen module, including version numbers installed on MASSIVE
 module show [module name]basic information for your chosen module, including version numbers installed on MASSIVE
