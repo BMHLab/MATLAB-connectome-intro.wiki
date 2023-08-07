@@ -1,12 +1,16 @@
 # Programming Language Exercises
 
+These exercises are intended to recap some of the topics covered in the previous sections (e.g. importing data, plotting data, simple statistics). These exercises are not specific to any particular language - you should attempt these in your choice of language. 
+
+The data required for the exercises are available in the repo [here](https://github.com/BMHLab/MATLAB-connectome-intro). Solutions are provided in MATLAB (`exercises.mlx` [here](https://github.com/BMHLab/MATLAB-connectome-intro)), and other languages coming soon. 
+
 ## Importing and Manipulating Data
 - Import the data from `2-subjects.csv` as an array, matrix or equivalent
 	- Note that each value is separated by commas
 	- The final result should be a 164 x 82 matrix: 
 [[https://github.com/BMHLab/MATLAB-connectome-intro/wiki/images/Picture5.png]]
-- Separate that data into 2 variables. The first variable should be called `subj1` and should contain the data from the first 82 rows. The next variable should be called `subj2` and should contain the data from the next 82 rows.
-	- The first 34 rows are the left hemisphere cortex. The next 7 are the left subcortex. The next 34 are the right hemisphere cortex. The last 7 are the right subcortex. 
+- Separate that data into 2 variables (which are square matrices). The first variable should be called `subj1` and should contain the data from the first 82 rows. The next variable should be called `subj2` and should contain the data from the next 82 rows.
+	- The first 34 rows/cols are the left hemisphere cortex. The next 7 are the left subcortex. The next 34 are the right hemisphere cortex. The last 7 are the right subcortex. 
 - Import the data from `coords.csv` as an array, matrix or equivalent into the variable `coords`
 	- The columns represent the x, y, and z coordinates (in order) of each datapoint in the connectivity matrices 
 	- The final result should be an 82 x 3 matrix: 
@@ -30,6 +34,8 @@
 		- `Correlation between log(subj1 edge weight) and log(subj2 edge weight) is 0.718259`
 	- Optionally, plot a line of regression and find the regression coefficients. 
 		- `Regression coefficients are  0.7398   -0.9963`
+
+## Advanced Exercises
 - GLM of eigenmodes
 	- Read in `modes.csv` to a variable `modes`. This should be a 34 x 25 matrix. Note that each of the 34 points corresponds to the first 34 points of the `subj` datasets. 
 	- Save the degree of the first 34 nodes of `subj1` to a variable called `subj1_degree` (ideally as a column). 
