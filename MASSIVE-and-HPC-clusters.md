@@ -55,34 +55,20 @@ See here for a [list of installed MASSIVE modules](https://docs.massive.org.au/M
 
 #### Here are some useful commands for handling modules on MASSIVE:
 
-module load [module name]
+To load your chosen module
+`module load [module name]`
 
+To unload your chosen module
+`module unload [module name]`
 
-* This will load your chosen module
+To list all currently loaded modules
+`module list`
 
-
-module unload [module name]
-
-
-* This will unload your chosen module
-
-
-module list
-
-
-* This will list all currently loaded modules
-
-
+To unload all currently loaded modules
 module purge
 
-
-* This will unload all currently loaded modules
-
-
-module show [module name]
-
-
-* This will provide basic information for your chosen module, including version numbers installed on MASSIVE
+To see basic information for your chosen module, including version numbers installed on MASSIVE
+module show [module name]basic information for your chosen module, including version numbers installed on MASSIVE
 
 
 ### VirtualGL
@@ -91,6 +77,6 @@ This is a graphics library for Unix that is needed when running some software on
 
 Many visualisation tools will fail if you haven’t loaded the virtualgl module and added ‘vglrun’ before your command
 
-* e.g., vglrun freeview […]
+* e.g., `vglrun freeview […]`
 
 This detail isn’t included in some of the attached tutorials on external websites or their example code, so make sure to include this where necessary when running code on MASSIVE
